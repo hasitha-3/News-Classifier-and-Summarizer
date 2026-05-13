@@ -6,7 +6,7 @@ import google.genai as genai
 
 CACHE_PATH = "cache/summary_cache.json"
 MAX_WORKERS = 5
-client = genai.Client(api_key="AIzaSyD_eAH0UNXg8bjBEUMT_zaeYxm7IS_XaA4")
+client = genai.Client(api_key="PUT_YOUR_API_KEY")
 
 def hash_text(text):
     return hashlib.md5(text.encode("utf-8")).hexdigest()
